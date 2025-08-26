@@ -1,0 +1,71 @@
+id_pessoa,data_inicio,data_fim,equipe,nivel,cargo
+1100049.0,2022-05-09,,,Diretor Financeiro,Diretor Financeiro
+2919306.0,2021-06-15,,,Presidente,Presidente
+2412559.0,2022-03-03,,Administrativo,Coordenadora,Coordenadora Administrativa
+3146107.0,2022-03-03,,Administrativo,Coordenadora,Coordenadora Administrativa
+2107308.0,2021-01-01,,Associados,,Associada
+1100023.0,2021-01-01,2023-10-17,Associados,,Associado
+2919306.0,2019-08-15,,Associados,,Associado
+1100049.0,2022-05-09,,Associados,,Associado
+,2023-04-19,,Associados,,Associado
+2919702.0,2022-10-05,,Associados,,Associado
+3526001.0,2020-09-03,,Associados,,Associado
+3504008.0,2021-01-01,,Associados,,Associado
+,2023-11-29,,BD Edu,,Analista de Formação Técnica
+,2024-06-10,,BD Lab,Analista,Especialista em IA
+,2024-04-22,,BD Lab,Líder,Líder de produtos e serviços de dados
+1100049.0,2022-05-09,,Captação,Líder,Líder de Parcerias e Projetos
+2919306.0,2019-08-15,,"Captação, Parcerias e Projetos",,
+3526001.0,2020-09-03,,"Captação, Parcerias e Projetos",,
+3133006.0,2022-09-05,2023-05-05,"Captação, Parcerias e Projetos",Gerente,Gerente de Captação
+2903201.0,2022-03-31,2023-02-07,"Captação, Parcerias e Projetos",Gerente,Gerente de Projetos
+3504008.0,2021-01-01,,Co-fundadores,,Co-fundador
+3526001.0,2020-09-03,,Co-fundadores,,Co-fundador
+2919306.0,2019-10-15,,Co-fundadores,,Co-fundador
+1100023.0,2021-01-01,2023-10-17,Co-fundadores,,Co-fundador
+2107308.0,2021-01-01,,Co-fundadores,,Co-fundadora
+,2023-11-21,,Comunicação,,
+,2023-10-16,,Comunicação,Analista,Analista de Audiovisual
+3554003.0,2021-04-01,,Comunicação,Analista,Analista de Criação
+3106200.0,2022-03-10,2023-10-11,Comunicação,Analista,Editora de Vídeo
+3509502.0,2021-07-01,,Comunicação,Gerente,Gestor de Comunicação
+3303807.0,2023-10-03,,Comunicação,,Voluntário(a)
+,2024-04-17,,Comunicação,,Voluntário(a)
+1100031.0,2022-04-18,,Conselho Fiscal,,Membra do Conselho Fiscal
+1100015.0,2022-04-18,,Conselho Fiscal,,Membro do Conselho Fiscal
+1100056.0,2022-04-18,,Conselho Fiscal,,Membro do Conselho Fiscal
+2919306.0,2019-08-15,,Dados,,
+3504008.0,2021-01-01,,Dados,,
+2308708.0,2022-03-14,2023-02-28,Dados,Analista,Analista de Dados
+3306305.0,2021-08-01,2023-06-30,Dados,Analista Pleno,Analista de Dados
+,2022-03-14,2022-08-18,Dados,Analista,Analista de Dados
+3302403.0,2022-09-05,2024-05-31,Dados,Analista,Analista de Dados
+1600303.0,2023-01-09,,Dados,Analista,Analista de Dados
+2707602.0,2022-03-14,2023-12-02,Dados,Analista,Analista de Dados
+4101804.0,2022-03-14,2022-08-08,Dados,Analista,Analista de Dados
+2607901.0,2022-09-05,2023-11-22,Dados,Analista,Analista de Dados
+3303500.0,2023-01-09,,Dados,Analista,Analista no Programa de Desenvolvimento de Dados
+,2021-01-12,2022-08-18,Dados,Assistente,Assistente de Dados
+,2021-02-01,2022-08-18,Dados,Assistente,Assistente de Dados
+,2024-06-10,,Dados,Analista,Desenvolvedor Backend
+,2024-07-01,,Dados,Analista,Engenheiro de Dados
+2919702.0,2021-01-12,2022-08-05,Dados,Gerente,Gerente de Dados
+4101804.0,2022-08-08,,Dados,Gerente,Gerente de Dados
+3305802.0,2022-10-04,2024-03-14,Dados,,Voluntário(a)
+3306305.0,2023-07-01,,Dados,,Voluntário(a)
+2313104.0,2023-01-16,2024-03-14,Dados,,Voluntário(a)
+3305109.0,2024-02-23,,Dados,,Voluntário(a)
+2905701.0,2021-09-28,2023-04-18,Dados,,Voluntário(a)
+2403103.0,2023-01-17,2024-03-14,Dados,,Voluntário(a)
+,2023-03-13,,Dados - Analytics,,Analista I
+3504008.0,2021-01-01,,Infraestrutura,,
+1100023.0,2021-01-01,2023-10-17,Infraestrutura,,
+3526001.0,2020-09-03,,Infraestrutura,,
+,2022-01-10,2022-08-18,Infraestrutura,Analista,Analista de Infraestrutura
+,2021-01-26,2022-08-18,Infraestrutura,Assistente,Assistente de Infraestrutura
+4300455.0,2022-05-02,2023-11-10,Infraestrutura,Analista,Engenheiro DevOps
+3303302.0,2022-08-08,2023-08-31,Infraestrutura,Analista,Engenheiro de Dados
+3548906.0,2022-01-01,2023-07-14,Infraestrutura,Gerente,Gerente de Infraestrutura
+3554003.0,2021-10-01,,Website,Analista,
+,2021-07-05,2022-08-18,Website,Gerente,
+2302206.0,2022-02-01,,Website,Gerente,Desenvolvedor Front-End

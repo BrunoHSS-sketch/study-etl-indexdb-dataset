@@ -1,0 +1,38 @@
+2025-08-25T16:56:51.355259-0300 | INFO | 🚀 Iniciando pipeline ETL
+2025-08-25T16:56:51.356258-0300 | INFO | 📁 Processando arquivos em: C:\Users\Bruno Henrique\MyProjects\study-etl-indexdb-dataset\data\raw
+2025-08-25T16:56:51.356258-0300 | INFO | ✅ Encontrados 4 arquivos CSV
+2025-08-25T16:56:51.356258-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_contabilidade.csv
+2025-08-25T16:56:51.358806-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_equipes.csv
+2025-08-25T16:56:51.359803-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_pessoas.csv
+2025-08-25T16:56:51.359803-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_receitas_planejadas.csv
+2025-08-25T16:56:51.359803-0300 | INFO | ⚠️ Arquivo ignorado: br_bd_indicadores_receitas_planejadas.csv
+2025-08-25T16:56:51.360805-0300 | INFO | 🚧 Iniciando transformação completa dos dados...
+2025-08-25T16:56:51.360805-0300 | SUCCESS | ✅ Contabilidade transformada com sucesso.
+2025-08-25T16:56:51.361802-0300 | SUCCESS | ✅ Equipes transformadas com sucesso.
+2025-08-25T16:56:51.363803-0300 | SUCCESS | ✅ Pessoas transformadas com sucesso.
+2025-08-25T16:56:51.363803-0300 | INFO | 💾 Iniciando etapa de carregamento. Destino: data/processed
+2025-08-25T16:56:51.364834-0300 | INFO | 🔄 Coletando dados transformados: contabilidade
+2025-08-25T16:56:51.376323-0300 | SUCCESS | ✅ contabilidade salvo com sucesso em data\processed\contabilidade.parquet
+2025-08-25T16:56:51.376323-0300 | INFO | 🔄 Coletando dados transformados: equipes
+2025-08-25T16:56:51.384176-0300 | SUCCESS | ✅ equipes salvo com sucesso em data\processed\equipes.parquet
+2025-08-25T16:56:51.385165-0300 | INFO | 🔄 Coletando dados transformados: pessoas
+2025-08-25T16:56:51.401225-0300 | SUCCESS | ✅ pessoas salvo com sucesso em data\processed\pessoas.parquet
+2025-08-25T16:56:59.479883-0300 | INFO | 🚀 Iniciando pipeline ETL
+2025-08-25T16:56:59.481327-0300 | INFO | 📁 Processando arquivos em: C:\Users\Bruno Henrique\MyProjects\study-etl-indexdb-dataset\data\raw
+2025-08-25T16:56:59.482334-0300 | INFO | ✅ Encontrados 4 arquivos CSV
+2025-08-25T16:56:59.482334-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_contabilidade.csv
+2025-08-25T16:56:59.485334-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_equipes.csv
+2025-08-25T16:56:59.486903-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_pessoas.csv
+2025-08-25T16:56:59.487909-0300 | INFO | 📄 Lendo arquivo: br_bd_indicadores_receitas_planejadas.csv
+2025-08-25T16:56:59.487909-0300 | INFO | ⚠️ Arquivo ignorado: br_bd_indicadores_receitas_planejadas.csv
+2025-08-25T16:56:59.487909-0300 | INFO | 🚧 Iniciando transformação completa dos dados...
+2025-08-25T16:56:59.487909-0300 | SUCCESS | ✅ Contabilidade transformada com sucesso.
+2025-08-25T16:56:59.488920-0300 | SUCCESS | ✅ Equipes transformadas com sucesso.
+2025-08-25T16:56:59.492188-0300 | SUCCESS | ✅ Pessoas transformadas com sucesso.
+2025-08-25T16:56:59.492188-0300 | INFO | 💾 Iniciando etapa de carregamento. Destino: data/processed
+2025-08-25T16:56:59.492188-0300 | INFO | 🔄 Coletando dados transformados: contabilidade
+2025-08-25T16:56:59.503805-0300 | SUCCESS | ✅ contabilidade salvo com sucesso em data\processed\contabilidade.parquet
+2025-08-25T16:56:59.505246-0300 | INFO | 🔄 Coletando dados transformados: equipes
+2025-08-25T16:56:59.510786-0300 | SUCCESS | ✅ equipes salvo com sucesso em data\processed\equipes.parquet
+2025-08-25T16:56:59.510786-0300 | INFO | 🔄 Coletando dados transformados: pessoas
+2025-08-25T16:56:59.526343-0300 | SUCCESS | ✅ pessoas salvo com sucesso em data\processed\pessoas.parquet
